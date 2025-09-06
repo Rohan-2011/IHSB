@@ -1,0 +1,336 @@
+body{
+    color: black;
+    background-color: goldenrod;
+    font-size: large;
+    font-style: italic;
+}
+h2{
+    text-align: center;
+    border: 1px solid;
+    background-color: white;
+    width: 280px;
+    margin-left: auto;
+    margin-right: auto;
+}
+footer{
+    text-align: center;
+}
+
+
+.border{
+    border-style: inset;
+    border-color: black;
+    background-color: gray;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    row-gap: 10px;
+    width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 30px;
+}
+h1{
+   text-align: center;
+    width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+     border: 1px solid;
+     background-color: blue;
+}
+nav{
+   background-color: blue; 
+}
+
+.footer {
+    background-color: #333; 
+    color: white; 
+    text-align: center; 
+    padding: 20px 0; 
+    margin-top: 50px; 
+    border-radius: 8px; 
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.1); 
+    font-family: 'Arial', sans-serif; 
+    font-size: 16px; 
+}
+
+
+.footer:hover {
+    background-color: #4CAF50; 
+    cursor: pointer; 
+    transition: background-color 0.3s ease; 
+}
+
+.navbar {
+    background-color: #333;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+.nav-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+
+.nav-list li {
+    margin: 0 20px;
+}
+
+
+.nav-item {
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: inline-block;
+    transition: all 0.3s ease;
+    border-radius: 5px;
+}
+
+.nav-item:hover {
+    background-color: #4CAF50;
+    color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: scale(1.1);
+}
+
+.border {
+    background-color: #f0f0f0;
+    border: 2px solid #4CAF50; 
+    padding: 20px;
+    max-width: 800px;
+    margin: 30px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.border:hover {
+    transform: scale(1.05);
+    border-color: #81C784; 
+}
+
+.animated-text {
+    font-size: 18px;
+    color: #333;
+    line-height: 1.8;
+    font-family: 'Arial', sans-serif;
+    opacity: 0; 
+    animation: fadeInUp 2s forwards; 
+}
+
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px); 
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0); 
+    }
+}
+
+.border {
+    transition: all 0.3s ease;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+
+.main-title {
+    font-size: 36px;
+    color: #4CAF50;
+    text-transform: uppercase;
+    margin-top: 50px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    border-width: 60PX;
+}
+
+
+.content-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+
+.info-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.info-item {
+    padding: 20px;
+    border-bottom: 2px solid #f0f0f0;
+    background-color: #ffffff;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.info-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+h2 {
+    font-size: 24px;
+    color: #4CAF50;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.info-text {
+    font-size: 18px;
+    color: #666;
+    line-height: 1.6;
+    text-align: left;
+    opacity: 0; 
+    animation: fadeIn 1.5s forwards; 
+}
+
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(20px); 
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0); 
+    }
+}
+
+
+#introduction .info-text {
+    animation-delay: 0.3s;
+}
+
+#curriculum .info-text {
+    animation-delay: 0.6s;
+}
+
+#academics .info-text {
+    animation-delay: 0.9s;
+}
+
+#achievement .info-text {
+    animation-delay: 1.2s;
+}
+
+
+@media (max-width: 768px) {
+    .main-title {
+        font-size: 28px;
+    }
+
+    .info-item {
+        padding: 15px;
+    }
+
+    .info-text {
+        font-size: 16px;
+    }
+}
+/* Body and overall page styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #4CAF50, #81C784);
+    margin: 0;
+    padding: 0;
+    color: white;
+    animation: backgroundAnimation 10s ease-in-out infinite;
+}
+
+/* Container for the main content */
+.container {
+    text-align: center;
+    padding: 50px;
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 10px;
+    margin: 50px auto;
+    width: 80%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* Title styling */
+.title {
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    animation: fadeIn 2s ease-out;
+}
+
+/* List styling */
+.advantages ul {
+    list-style: none;
+    padding: 0;
+}
+
+.advantages li {
+    font-size: 1.2em;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.advantages li:hover {
+    background-color: #81C784;
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes backgroundAnimation {
+    0% {
+        background: linear-gradient(135deg, #4CAF50, #81C784);
+    }
+    50% {
+        background: linear-gradient(135deg, #2196F3, #64B5F6);
+    }
+    100% {
+        background: linear-gradient(135deg, #4CAF50, #81C784);
+    }
+}
+
